@@ -69,6 +69,6 @@ struct HawkEyeSettings: View {
         // Debug logging is a power-user knob, not for the Settings UI.
         // Enable with:
         //   defaults write cc.jorviksoftware.HawkEye HawkEye.debugLogging -bool YES
-        // Then relaunch HawkEye. Output goes to /tmp/hawkeye.log.
+        // No relaunch needed. Output goes to ~/Library/Logs/HawkEye/hawkeye.log.
     }
 }
